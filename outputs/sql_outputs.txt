@@ -1,0 +1,50 @@
+=== HOTEL SQL OUTPUTS ===
+Q1: ['user_id', 'room_no']
+(1, '102')
+(2, '102')
+(3, '201')
+
+Q2: ['booking_id', 'total_amount']
+(2, 70.0)
+(3, 50.0)
+
+Q3: ['bill_id', 'total_bill']
+(no rows)
+
+Q4: ['month', 'item_name', 'total_quantity', 'status']
+('2021-10', 'Breakfast', 2, 'Most Ordered')
+('2021-11', 'Laundry', 2, 'Least Ordered')
+('2021-11', 'Breakfast', 3, 'Most Ordered')
+('2021-12', 'Breakfast', 1, 'Most Ordered')
+
+Q5: ['month', 'user_id', 'name', 'total_bill']
+('2021-10', 2, 'Jane Smith', 15.0)
+('2021-11', 3, 'Bob Johnson', 50.0)
+
+=== CLINIC SQL OUTPUTS ===
+Q1: ['sales_channel', 'total_revenue']
+('Online', 21000.0)
+('In-person', 13000.0)
+
+Q2: ['uid', 'name', 'total_amount']
+(1, 'John Doe', 9000.0)
+(2, 'Jane Smith', 8500.0)
+(3, 'Bob Johnson', 7000.0)
+(5, 'Charlie Wilson', 6000.0)
+(4, 'Alice Brown', 3500.0)
+
+Q3: ['month', 'revenue', 'expenses', 'profit', 'status']
+('2021-10', 13500.0, 5300.0, 8200.0, 'Profit')
+('2021-11', 10500.0, 5200.0, 5300.0, 'Profit')
+('2021-12', 10000.0, 4500.0, 5500.0, 'Profit')
+
+Q4: ['month', 'city', 'clinic_name', 'profit']
+('2021-10', 'Houston', 'Metro Clinic', 3700.0)
+('2021-10', 'New York', 'City Health Clinic', 4500.0)
+('2021-11', 'Houston', 'Metro Clinic', 1300.0)
+('2021-11', 'Los Angeles', 'Downtown Medical', 4000.0)
+('2021-12', 'Chicago', 'Suburban Care', 5500.0)
+
+Q5: ['month', 'state', 'clinic_name', 'profit']
+(no rows)
+

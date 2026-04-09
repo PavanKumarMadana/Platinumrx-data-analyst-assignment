@@ -1,0 +1,8 @@
+=== PYTHON OUTPUTS ===
+2 hrs 10 minutes
+1 hr 0 minutes
+45 minutes
+0 minutes
+helo
+progamin
+abc
